@@ -1,2 +1,2 @@
-# JS_EMU
+# JS_emu
 Protocol Emulator ASIC
