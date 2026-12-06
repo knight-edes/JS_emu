@@ -1,2 +1,2 @@
-# Aalu_ASIC
+# JS_EMU
 Protocol Emulator ASIC
